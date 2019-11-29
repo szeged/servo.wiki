@@ -1,4 +1,4 @@
-Track the state of the missing functions in order to run the basic compute example in the link
+Track the state of the missing functions in order to run the basic compute example from: https://hello-webgpu-compute.glitch.me/
 
 GPU:
 - [x] requestAdapter
