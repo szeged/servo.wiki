@@ -4,7 +4,7 @@ GPU:
 - [x] requestAdapter
 
 Adapter:
-- [ ] requestDevice
+- [x] requestDevice
 
 Device:
 - [ ] createBufferMapped
