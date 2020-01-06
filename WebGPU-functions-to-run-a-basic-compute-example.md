@@ -7,8 +7,8 @@ Adapter:
 - [x] requestDevice
 
 Device:
-- [ ] createBufferMapped
-- [ ] createBuffer
+- [x] createBufferMapped
+- [x] createBuffer
 - [ ] createBindGroupLayout
 - [ ] createPipelineLayout
 - [ ] createBindGroup
