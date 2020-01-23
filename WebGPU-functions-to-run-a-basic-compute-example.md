@@ -9,8 +9,8 @@ Adapter:
 Device:
 - [x] createBufferMapped
 - [x] createBuffer
-- [ ] createBindGroupLayout
-- [ ] createPipelineLayout
+- [x] createBindGroupLayout
+- [x] createPipelineLayout
 - [ ] createBindGroup
 - [ ] createComputePipeline
 - [ ] createShaderModule
