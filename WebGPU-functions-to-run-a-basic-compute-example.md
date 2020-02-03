@@ -15,7 +15,7 @@ Device:
 - [ ] createComputePipeline
 - [ ] createShaderModule
 - [ ] createCommandEncoder*
-- [ ] defaultQueue
+- [ ] defaultQueue*
 
 Queue:
 - [ ] submit
