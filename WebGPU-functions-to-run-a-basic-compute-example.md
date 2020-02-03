@@ -11,7 +11,7 @@ Device:
 - [x] createBuffer
 - [x] createBindGroupLayout
 - [x] createPipelineLayout
-- [ ] createBindGroup
+- [x] createBindGroup
 - [ ] createComputePipeline
 - [ ] createShaderModule
 - [ ] createCommandEncoder
