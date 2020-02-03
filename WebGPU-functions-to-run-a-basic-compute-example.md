@@ -14,16 +14,16 @@ Device:
 - [x] createBindGroup
 - [ ] createComputePipeline
 - [ ] createShaderModule
-- [ ] createCommandEncoder
+- [ ] createCommandEncoder*
 - [ ] getQueue
 
 Queue:
 - [ ] submit
 
 CommandEncoder:
-- [ ] beginComputePass
-- [ ] copyBufferToBuffer
-- [ ] finish
+- [ ] beginComputePass*
+- [ ] copyBufferToBuffer*
+- [ ] finish*
 
 ComputePassencoder:
 - [ ] setPipeline
@@ -33,3 +33,5 @@ ComputePassencoder:
 
 Buffer:
 - [ ] mapReadAsync
+
+* WIP
