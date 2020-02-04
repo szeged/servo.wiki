@@ -18,7 +18,7 @@ Device:
 - [ ] defaultQueue*
 
 Queue:
-- [ ] submit
+- [ ] submit*
 
 CommandEncoder:
 - [ ] beginComputePass*
