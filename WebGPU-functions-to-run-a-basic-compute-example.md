@@ -28,8 +28,8 @@ CommandEncoder:
 ComputePassencoder:
 - [ ] setPipeline
 - [ ] setBindGroup
-- [ ] dispatch
-- [ ] endPass
+- [ ] dispatch*
+- [ ] endPass*
 
 Buffer:
 - [ ] mapReadAsync
