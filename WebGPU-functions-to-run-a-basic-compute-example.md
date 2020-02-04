@@ -27,7 +27,7 @@ CommandEncoder:
 
 ComputePassencoder:
 - [ ] setPipeline
-- [ ] setBindGroup
+- [ ] setBindGroup*
 - [ ] dispatch*
 - [ ] endPass*
 
